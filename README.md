@@ -3,6 +3,9 @@
 ## Proje Tanımı
 GoldApiTask, gerçek zamanlı altın fiyatlarına göre dinamik olarak hesaplanan ürün fiyatlarını listeleyen, renk ve popülerlik filtreleri içeren, React frontend ve Express backend kullanan bir ürün listeleme uygulamasıdır.
 
+
+<img width="400" height="250" alt="Ekran Resmi 2025-08-03 01 13 46" src="https://github.com/user-attachments/assets/b2ad9ce2-181c-4128-a8cf-ebe204e7997a" />
+
 ---
 
 ## Özellikler
